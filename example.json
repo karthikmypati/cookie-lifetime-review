@@ -1,0 +1,9 @@
+{
+  "days": 1,
+  "ages": {
+    "sid": null,
+    "prefs": 86400,
+    "demo": 90000,
+    "old": 0
+  }
+}
